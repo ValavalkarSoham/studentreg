@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration form</title>
+</head>
+<body>
+    <main>
+        <form>
+    <header>
+        <h1>Parul university</h1>
+      </header>
+      <p>Enter details carefully</p>
+      <br></br>
+      <section>
+        <h2>Student Details</h2>
+        <h3>Name:
+        <input type="text" 
+        name="name"
+        id="name"
+        placeholder="enter your name"
+        required
+        >
+
+    
+        <h3>Father name:
+        <input type="text" 
+        name="fname"
+        id="fname"
+        placeholder="enter your father's name"
+        ><br><br>
+
+        Mother name:
+        <input type="text" 
+        name="mname"
+        id="mname"
+        placeholder="enter your Mother's name"
+        ><br><br>
+
+        Email:
+        <input type="email" 
+        name="email"
+        id="email"
+        placeholder="enter your Mother's name"
+        >
+        <br><br>
+
+        Phone Number:
+        <input type="number" 
+        name="phone"
+        id="phone"
+        placeholder="enter your Phone number"
+        ><br><br>
+
+        Date of Birth:
+        <input type="date" 
+        name="dob"
+        id="dob"
+        required
+        >
+        <br><br>
+
+
+        Password:
+        <input type="password" 
+        name="password"
+        id="password"
+        placeholder="Enter your password"
+        required
+        >
+        <br><br>
+
+        Personel website:
+        <input type="url" 
+        name="website"
+        id="website"
+        placeholder="enter url of your website"
+        required
+        >
+        <br><br>
+
+        Upload Photo:
+        <input type="file" name="image" id="image">
+        <br><br>
+
+        <h3>Gender:</h3>
+        <input type="radio" name="gender" id="male">male</input>
+        <input type="radio" name="gender" id="female">female</input>
+        <input type="radio" name="gender" id="other">other</input>
+        <br><br>
+        <h3>
+        Hobbies:</h3>
+        <input type="checkbox" name="reading">reading</input>
+        <input type="checkbox" name="sports">sports</input>
+        <input type="checkbox" name="cooking">cooking</input>
+        <input type="checkbox" name="painting">painting</input>
+        </h3>
+
+        <h3>Course:</h3>
+        <select name="course" id="course">
+            <option value="MCA">MCA</option>
+            <option value="BCA">BCA</option>
+            <option value="Btech">Btech</option>
+            <option value="Mtech">Mtech</option>
+        </select>
+
+        <h3>
+        Skills:</h3>
+        <input type="checkbox" name="html">html</input>
+        <input type="checkbox" name="java">java</input>
+        <input type="checkbox" name="javascript">javascript</input>
+        <input type="checkbox" name="css">css</input>
+
+        </h3>
+        <br><br>
+        <h3>
+        Address:<br>
+         <textarea name="address" id="address" placeholder="enter your addresss" rows="6" cols="30" ></textarea>
+        </h3>
+
+
+    <button name="reg" value="reg" id="reg">register</button>
+    <button name="clear" value="clear" id="clear">Clear Form</button>
+    </section>
+    </form>
+
+ 
+
+    
+    </main>  
+    <h2>PU fees details</h2>
+
+    <table id="fees" border="1">
+        MCA
+        <tr>
+            <th>Semester</th>
+            <th>Tution</th>
+            <th>Exams</th>
+            <th>Library</th>
+            <th>Total</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>30,000</td>
+            <td>10,000</td>
+            <td>5000</td>
+            <td>45,000</td>
+            </tr>
+        
+        <tr>
+            <td>2</td>
+            <td>30,000</td>
+            <td>10,000</td>
+            <td>5000</td>
+            <td>45,000</td>
+            </tr>
+
+        <tr>
+            <td>3</td>
+            <td>30,000</td>
+            <td>10,000</td>
+            <td>5000</td>
+            <td>45,000</td>
+            </tr>
+
+        <tr>
+            <td>4</td>
+            <td>30,000</td>
+            <td>10,000</td>
+            <td>5000</td>
+            <td>45,000</td>
+            </tr>
+
+        <tr rowspan="2">
+          
+            <th id="gt" colspan="4">       Grand total</th>
+            <td> 1,80,000</td>
+            </tr>
+
+    </table>
+    <br><br><br>
+
+      
+  <footer><p>@copyrigth pu student registration 2026</p></footer>
+    
+</body>
+</html>
